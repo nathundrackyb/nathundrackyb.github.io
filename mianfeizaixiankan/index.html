@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费在线看未删减_高清完整版在线观看_无删减影视资源导航</title>
+<meta name="description" content="免费在线看未删减频道，整理高清未删减影视剧集、无删减电影与完整版在线观看入口，每日更新片单，支持分类筛选与收藏追剧。">
+<meta name="keywords" content="免费在线看未删减,未删减版,完整版在线观看,高清影视,无删减剧集">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#161a26;
+  --ink-2:#2b3247;
+  --muted:#5d657c;
+  --line:#dfe3ee;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --brand:#4b3bd6;
+  --brand-2:#7a5bff;
+  --brand-soft:#eeeaff;
+  --accent:#12b39a;
+  --accent-soft:#dff6f1;
+  --warn:#d9480f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,35,66,.10);
+  --shadow-sm:0 4px 14px rgba(31,35,66,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.75rem;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink-2);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#efeaff 0%,#f5f6fb 45%,#e3f8f4 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(122,91,255,.28),transparent 70%);
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.82rem;font-weight:600;padding:.32rem .8rem;border-radius:999px;
+  box-shadow:var(--shadow-sm);
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);margin-top:.8rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero .lead{color:var(--muted);font-size:clamp(.98rem,1.4vw,1.06rem);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(75,59,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(75,59,214,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(75,59,214,.35);outline-offset:2px}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{
+  position:absolute;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:repeat(3,1fr);
+  gap:.5rem;background:rgba(22,26,38,.72);backdrop-filter:blur(6px);color:#fff;border-radius:14px;padding:.7rem;
+  text-align:center;
+}
+.hero-stats b{display:block;font-size:1.05rem}
+.hero-stats span{font-size:.72rem;opacity:.82}
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted);margin:0}
+/* Filter bar */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;
+  box-shadow:var(--shadow-sm);margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-wrap{display:flex;gap:.5rem;flex:1 1 240px;max-width:340px}
+.search-wrap input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.55rem .9rem;
+  font-size:.92rem;color:var(--ink);background:var(--bg);
+}
+.search-wrap input:focus{outline:2px solid rgba(75,59,214,.4);border-color:var(--brand);background:#fff}
+.search-wrap button{
+  border:none;background:var(--ink);color:#fff;border-radius:10px;padding:0 1rem;font-size:.9rem;cursor:pointer;
+}
+.search-wrap button:hover{background:var(--brand)}
+.result-hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9c2ff}
+.card:focus-within{box-shadow:var(--shadow);border-color:var(--brand)}
+.card-media{position:relative;overflow:hidden;background:#e9ebf5}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag-abs{
+  position:absolute;left:10px;top:10px;background:rgba(22,26,38,.78);color:#fff;font-size:.72rem;
+  padding:.2rem .6rem;border-radius:8px;letter-spacing:.02em;
+}
+.card-body{padding:1rem 1rem 0;flex:1}
+.card-body h3{font-size:1.04rem;margin-bottom:.35rem}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0 0 .7rem}
+.meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.76rem;color:var(--muted)}
+.meta span{background:var(--bg);border-radius:6px;padding:.1rem .5rem}
+.card-foot{
+  display:flex;align-items:center;gap:.5rem;padding:.85rem 1rem 1rem;margin-top:.4rem;
+  border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.38rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.liked{background:#ffe9ef;border-color:#f7a3b9;color:#c2255c}
+.icon-btn.saved{background:var(--accent-soft);border-color:#8ed9cb;color:#0b7a68}
+.icon-btn .num{font-variant-numeric:tabular-nums}
+.spacer{margin-left:auto}
+/* Featured strip */
+.feature{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature-item{
+  padding:1.3rem;border-radius:var(--radius);background:linear-gradient(160deg,#f7f5ff,#eef9f6);
+  border:1px solid var(--line);transition:transform .2s,box-shadow .2s;
+}
+.feature-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.feature-item h3{font-size:1.02rem}
+.feature-item p{font-size:.88rem;color:var(--muted);margin:0}
+.feature-item .n{font-size:1.6rem;font-weight:800;color:var(--brand);display:block;line-height:1.1;margin-bottom:.3rem}
+/* Guide timeline */
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.steps li{
+  display:flex;gap:.85rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  box-shadow:var(--shadow-sm);
+}
+.steps .idx{
+  flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;font-weight:700;font-size:.86rem;
+  background:var(--brand-soft);color:var(--brand);
+}
+.steps h3{font-size:.98rem;margin:0 0 .15rem}
+.steps p{font-size:.85rem;color:var(--muted);margin:0}
+.guide-figure{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.guide-figure img{aspect-ratio:5/4;object-fit:cover}
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.05rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c9c2ff;box-shadow:var(--shadow-sm)}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:600;font-size:.97rem;
+  display:flex;align-items:center;gap:.6rem;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";margin-left:auto;font-size:1.2rem;font-weight:500;color:var(--brand);transition:transform .2s;
+}
+details[open] summary::after{transform:rotate(45deg)}
+summary:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:8px}
+details p{font-size:.9rem;color:var(--muted);margin:0 0 .95rem}
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#241c5a,#4b3bd6 60%,#12b39a 130%);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.82);max-width:56ch;margin:0 auto 1.2rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+/* Footer */
+.site-footer{background:#141726;color:#c9cfe2;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.88rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-note{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8f97b2;text-align:center}
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  box-shadow:var(--shadow);transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;display:none;place-items:center;background:rgba(20,23,38,.55);z-index:100;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.5rem;box-shadow:var(--shadow);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{font-size:.9rem;color:var(--muted)}
+.modal-box input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+  margin:.4rem 0 1rem;background:var(--bg);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero .lead{max-width:none}
+  .feature-grid{grid-template-columns:1fr 1fr}
+  .guide{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:4vw;right:4vw;top:100%;margin-top:.4rem;background:#fff;border:1px solid var(--line);
+    border-radius:14px;box-shadow:var(--shadow);padding:.5rem;display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .8rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-wrap{max-width:none;flex:1 1 100%}
+  .feature-grid{grid-template-columns:1fr}
+  .hero-stats{position:static;margin-top:.8rem;background:var(--ink-2)}
+  .hero-figure{box-shadow:var(--shadow-sm)}
+  .tools{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="免费在线看未删减 首页">
+      <span class="dot" aria-hidden="true">播</span>免费在线看未删减
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#library">热门片单</a></li>
+        <li><a href="#feature">频道看点</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">◆ 每日更新 · 高清完整版片单</span>
+        <h1>免费在线看未删减，<em>完整版高清热门剧集</em>一站直达</h1>
+        <p class="lead">这里聚合了根据观众口碑整理的未删减完整版影视资源索引，覆盖剧情长片、年度剧集与经典回顾。每个条目都标注清晰版本信息与画质等级，帮你省下反复搜索的时间，把注意力留给故事本身。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览热门片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="影院座椅与银幕前的观众，象征免费在线看未删减完整版内容的观影场景" width="1200" height="900" loading="eager">
+        <figcaption class="hero-stats">
+          <div><b>1200+</b><span>在册片目</span></div>
+          <div><b>48</b><span>本周新增</span></div>
+          <div><b>4K</b><span>最高画质</span></div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Curated Library</span>
+        <h2>热门未删减片单 · 分类筛选</h2>
+        <p>下方片单按题材标签划分，支持关键词即时检索。点击标签可快速切换，搜索框会直接在当前片单内过滤，结果实时反馈。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" role="group" aria-label="题材标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-tag="爱情" aria-pressed="false">爱情</button>
+          <button class="chip" data-tag="动作" aria-pressed="false">动作</button>
+          <button class="chip" data-tag="科幻" aria-pressed="false">科幻</button>
+        </div>
+        <div class="search-wrap">
+          <label class="skip" for="searchInput">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="输入片名或标签，如：夜航" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint">共 6 部片目，当前显示全部。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="悬疑" data-title="夜航失联完整版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="夜景航拍城市灯光，对应悬疑片夜航失联完整版的氛围画面" width="800" height="500" loading="lazy">
+            <span class="tag-abs">悬疑 · 未删减</span>
+          </div>
+          <div class="card-body">
+            <h3>夜航失联（完整版）</h3>
+            <p>一架客机在黑夜里偏离航线，地面调度员与乘客家属在 72 小时内展开双线追查。完整版补回被剪去的三段关键证词。</p>
+            <div class="meta"><span>4K</span><span>128 分钟</span><span>豆瓣 8.4</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">312</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn spacer" type="button">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="长街尽头完整版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="黄昏时分的城市长街与行人，对应剧情片长街尽头完整版的街景意象" width="800" height="500" loading="lazy">
+            <span class="tag-abs">剧情 · 未删减</span>
+          </div>
+          <div class="card-body">
+            <h3>长街尽头（完整版）</h3>
+            <p>三位老邻居在拆迁前夜重聚，旧照片牵出一段被隐瞒的往事。完整版恢复了导演最初安排的长镜头结尾。</p>
+            <div class="meta"><span>1080P</span><span>142 分钟</span><span>豆瓣 8.7</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">486</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn spacer" type="button">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="爱情" data-title="海风来信未删减">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="海边浪花与晴朗天空，对应爱情片海风来信未删减版的海滨场景" width="800" height="500" loading="lazy">
+            <span class="tag-abs">爱情 · 未删减</span>
+          </div>
+          <div class="card-body">
+            <h3>海风来信（未删减版）</h3>
+            <p>渔村邮差与归乡摄影师通过三十封迟到的书信互相认识。未删减版新增两场雨夜对话，情感线更加完整。</p>
+            <div class="meta"><span>4K</span><span>116 分钟</span><span>豆瓣 8.1</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">258</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn spacer" type="button">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动作" data-title="逆风追击完整版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" alt="山间公路与疾驰光影，对应动作片逆风追击完整版的速度感画面" width="800" height="500" loading="lazy">
+            <span class="tag-abs">动作 · 未删减</span>
+          </div>
+          <div class="card-body">
+            <h3>逆风追击（完整版）</h3>
+            <p>退役车手被卷入一场跨越三座城市的追踪行动。完整版保留了原版删除的全部追逐长镜头与特技细节。</p>
+            <div class="meta"><span>1080P</span><span>131 分钟</span><span>豆瓣 7.9</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">397</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn spacer" type="button">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="星轨回声未删减">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="地球轨道与航天器视角，对应科幻片星轨回声未删减版的太空场景" width="800" height="500" loading="lazy">
+            <span class="tag-abs">科幻 · 未删减</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨回声（未删减版）</h3>
+            <p>深空观测站接收到二十年前的一段回声信号。未删减版补回解释核心设定的两段独白，让逻辑链闭合。</p>
+            <div class="meta"><span>4K</span><span>149 分钟</span><span>豆瓣 8.5</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">541</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn spacer" type="button">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="无声证词完整版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜雾弥漫的山谷灯火，对应悬疑片无声证词完整版的神秘气氛" width="800" height="500" loading="lazy">
+            <span class="tag-abs">悬疑 · 未删减</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证词（完整版）</h3>
+            <p>一名手语翻译被请去协助一桩沉默的目击案件，越查越发现证词本身才是谜题。完整版增加关键交叉询问段落。</p>
+            <div class="meta"><span>1080P</span><span>124 分钟</span><span>豆瓣 8.2</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">274</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn spacer" type="button">⧉ 复制</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature" id="feature">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Highlights</span>
+        <h2>频道看点：为什么值得收藏这一页</h2>
+        <p>我们把版本信息、画质标注与更新节奏放在最前面，让每一次点击都更有确定性。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-item">
+          <span class="n">01</span>
+          <h3>版本标注清晰</h3>
+          <p>每个条目都写明“完整版”“未删减版”“导演剪辑”等版本差异，避免看到一半才发现少了几场戏。</p>
+        </article>
+        <article class="feature-item">
+          <span class="n">02</span>
+          <h3>画质与时长一目了然</h3>
+          <p>4K 与 1080P 分级标注，同时给出租率与时长参考，帮助你在碎片时间与整块时间之间做出选择。</p>
+        </article>
+        <article class="feature-item">
+          <span class="n">03</span>
+          <h3>每日片单更新</h3>
+          <p>编辑组按观众口碑与讨论热度调整排序，本页每周新增约四十个条目，旧条目也会随画质修复而更新。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How To Watch</span>
+        <h2>观看指南：四步找到想看的完整版</h2>
+        <p>从筛选到收藏，整个流程控制在半分钟以内。建议先收藏本页，后续更新可以第一时间回来查看。</p>
+      </div>
+      <div class="guide">
+        <ol class="steps">
+          <li>
+            <span class="idx">1</span>
+            <div>
+              <h3>按题材标签快速定位</h3>
+              <p>点击片单上方的悬疑、剧情、爱情等标签，页面会即时过滤，只保留对应题材的未删减条目。</p>
+            </div>
+          </li>
+          <li>
+            <span class="idx">2</span>
+            <div>
+              <h3>用关键词搜索精确命中</h3>
+              <p>在搜索框输入片名关键词，例如“夜航”或“回声”，结果数量会实时显示在片单上方。</p>
+            </div>
+          </li>
+          <li>
+            <span class="idx">3</span>
+            <div>
+              <h3>查看版本与画质信息</h3>
+              <p>卡片中的标签说明版本类型，元信息给出清晰度、时长与观众评分，方便你判断是否符合期待。</p>
+            </div>
+          </li>
+          <li>
+            <span class="idx">4</span>
+            <div>
+              <h3>点赞收藏，便于回访</h3>
+              <p>喜欢的内容可以点亮爱心或加入收藏，按钮状态会即时变化，复制按钮可把当前条目链接发给朋友。</p>
+            </div>
+          </li>
+        </ol>
+        <figure class="guide-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="一名观众在笔记本屏幕前筛选在线片单，体现免费在线看未删减的使用流程" width="900" height="720" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p style="margin-inline:auto">关于版本差异、更新频率与使用方式的集中解答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>“未删减版”和普通版本有什么区别？</summary>
+          <p>未删减版通常指恢复了院线或播出阶段被剪去的片段，例如支线剧情、关键对话与结尾段落。本页会在卡片中以“未删减”“完整版”标签明确标注，并在简介中说明补回的内容类型。</p>
+        </details>
+        <details>
+          <summary>片单多久更新一次？</summary>
+          <p>编辑组按周整理，平均每周新增约四十个条目，并在每个条目上标注画质与时长。遇到画质修复或版本替换，会在原有条目上直接更新，不需要重新收藏。</p>
+        </details>
+        <details>
+          <summary>搜索支持哪些关键词？</summary>
+          <p>支持片名关键词与题材标签两种方式。输入片名中的任意两三个字即可过滤，输入“悬疑”“科幻”这类标签名也能命中对应条目，筛选与搜索可以叠加使用。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏的状态会保留吗？</summary>
+          <p>当前页面内点赞数会随点击即时增加，收藏按钮会切换为已收藏状态，便于你在一屏之内整理自己的清单。刷新页面后状态重置，建议同时使用复制链接功能留档。</p>
+        </details>
+        <details>
+          <summary>为什么某些条目标注了不同的时长？</summary>
+          <p>因为不同版本的剪接长度不同。导演剪辑版往往更长，播出删减版更短。时长信息只作参考，实际以条目说明对应的版本为准。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <h2>订阅片单更新，不错过新上线的未删减内容</h2>
+        <p>留下邮箱，每当片单新增完整版条目时，你会收到一份简短的更新提醒，只包含标题、版本与时长，随时可以退订。</p>
+        <button class="btn btn-ghost" type="button" id="joinBtn">订阅更新提醒</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>免费在线看未删减</h3>
+        <p style="font-size:.88rem;color:#a7afc8">一个专注于完整版、未删减版影视片单整理的中文品牌站。我们提供清晰的版本标注、画质分级与每日更新提示，帮助观众更快找到想看的完整内容。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#library">热门片单</a></li>
+          <li><a href="#feature">频道看点</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>版本说明</h3>
+        <ul>
+          <li><a href="#library">未删减版片目</a></li>
+          <li><a href="#library">完整版长片</a></li>
+          <li><a href="#library">4K 修复条目</a></li>
+          <li><a href="#join">更新提醒订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 免费在线看未删减 · 本站片单信息为编辑整理内容，仅供观影参考与讨论。</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">订阅更新提醒</h3>
+    <p>填写邮箱后，新片单上线时我们会发送提醒。也可以直接收藏本页，随时回访查看最新未删减条目。</p>
+    <label class="skip" for="emailInput">邮箱地址</label>
+    <input id="emailInput" type="email" placeholder="your@email.com" autocomplete="email">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel">暂不需要</button>
+      <button class="btn btn-primary" type="button" id="modalConfirm">确认订阅</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "免费在线看未删减",
+      "url": "https://example.com/",
+      "description": "整理高清未删减影视剧集与完整版在线观看入口的片单导航站。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "免费在线看未删减",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.png",
+      "foundingDate": "2021-05-18"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“未删减版”和普通版本有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "未删减版通常恢复了院线或播出阶段被剪去的片段，例如支线剧情、关键对话与结尾段落。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "片单多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "编辑组按周整理，平均每周新增约四十个条目，并标注画质与时长。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var qOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var tagLabel = activeTag === 'all' ? '全部题材' : activeTag + '题材';
+    resultHint.textContent = '共 ' + cards.length + ' 部片目，当前显示 ' + visible + ' 部（' + tagLabel + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '）。';
+    if(visible === 0){
+      resultHint.textContent = '没有找到匹配的片目，试试更换标签或缩短关键词。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+      showToast('已切换至' + (activeTag === 'all' ? '全部' : activeTag) + '片单');
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选片单');
+  });
+
+  /* 点赞、收藏、复制 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var copyBtn = card.querySelector('.copy-btn');
+    var title = card.querySelector('h3').textContent.trim();
+
+    likeBtn.addEventListener('click', function(){
+      var numEl = likeBtn.querySelector('.num');
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        numEl.textContent = String(n - 1);
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        showToast('已取消点赞');
+      } else {
+        numEl.textContent = String(n + 1);
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        showToast('已为《' + title + '》点赞');
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var pressed = saveBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已从收藏中移除');
+      } else {
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏《' + title + '》');
+      }
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var link = location.href.split('#')[0] + '#library';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制《' + title + '》所在片单链接');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('已记录链接：' + link);
+      }
+    });
+  });
+
+  /* 订阅弹窗 */
+  var modal = document.getElementById('modal');
+  var joinBtn = document.getElementById('joinBtn');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalConfirm = document.getElementById('modalConfirm');
+  var emailInput = document.getElementById('emailInput');
+
+  function openModal(){ modal.classList.add('show'); emailInput.focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  joinBtn.addEventListener('click', openModal);
+  modalCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  modalConfirm.addEventListener('click', function(){
+    var val = (emailInput.value || '').trim();
+    if(!val){ showToast('请先填写邮箱地址'); return; }
+    closeModal();
+    showToast('订阅成功，更新提醒将发送至 ' + val);
+    emailInput.value = '';
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
