@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ppt背景模板_高清商务演示背景_免费PPT背景下载</title>
+<meta name="description" content="ppt背景模板资源站精选高清商务、科技、学术与极简演示背景，提供分辨率与配色参考，帮助快速完成演示文稿设计。">
+<meta name="keywords" content="ppt背景模板,PPT背景,商务演示背景,科技背景,极简背景,高清背景图">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "PPT背景模板",
+  "url": "https://pptbgtm.example.com",
+  "description": "ppt背景模板资源站，精选高清商务、科技、学术与极简演示背景。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://pptbgtm.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#2F5D8A;
+  --primary-dark:#22456A;
+  --accent:#E8843C;
+  --accent-soft:#FBEADE;
+  --ink:#1E2A36;
+  --muted:#5D6B7A;
+  --line:#DDE4EC;
+  --bg:#F4F7FB;
+  --card:#FFFFFF;
+  --shadow:0 6px 24px rgba(31,58,91,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--primary-dark);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),#4C89BF);
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  position:relative;font-size:.95rem;color:var(--muted);padding:.35rem 0;
+  transition:color .2s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:var(--accent);transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary-dark)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{
+  background:var(--primary);color:#fff;border:none;border-radius:999px;
+  padding:.55rem 1.15rem;font-size:.9rem;font-weight:600;
+  transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--primary-dark);transform:translateY(-1px)}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:9px;
+  width:42px;height:38px;position:relative;
+}
+.menu-toggle span{
+  position:absolute;left:11px;right:11px;height:2px;background:var(--primary-dark);
+  transition:.25s;
+}
+.menu-toggle span:nth-child(1){top:12px}
+.menu-toggle span:nth-child(2){top:18px}
+.menu-toggle span:nth-child(3){top:24px}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(24,45,70,.92),rgba(47,93,138,.78)),
+    url("https://images.unsplash.com/photo-1541877944-ac82a091518a?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#FFC99A}
+.hero p{color:#DCE7F2;font-size:1.02rem;max-width:40rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.75rem 1.6rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,132,60,.35)}
+.btn-primary:hover{background:#D2742C;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-facts{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:16px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-facts div{text-align:center}
+.hero-facts strong{display:block;font-size:1.5rem;color:#FFD9B8;line-height:1.3}
+.hero-facts span{font-size:.82rem;color:#DCE7F2}
+
+/* 通用 section */
+.section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--accent);background:var(--accent-soft);padding:.28rem .8rem;border-radius:999px;
+  margin-bottom:.8rem;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.45rem,2.6vw,2rem);margin:0 0 .7rem;line-height:1.35;color:var(--primary-dark);
+}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem}
+
+/* 搜索与筛选 */
+.filter-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.filter-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:.9rem}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.55rem;
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;background:#F8FAFD;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(47,93,138,.13)}
+.search-box input{
+  border:none;background:none;outline:none;flex:1;font-size:.95rem;color:var(--ink);
+}
+.search-hint{font-size:.82rem;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;transition:.2s;
+}
+.tag:hover{border-color:var(--primary);color:var(--primary)}
+.tag[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* 卡片网格 */
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.5rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,58,91,.16);border-color:#C6D6E8}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#E9EFF6}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,42,54,.72);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--primary-dark);line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted)}
+.card-meta{
+  display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:#7C8A99;
+}
+.chip{background:#F1F5FA;border-radius:6px;padding:.15rem .5rem}
+.card-foot{
+  margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.35rem;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary)}
+.icon-btn.liked{background:#FDEDE4;border-color:var(--accent);color:#C1601F}
+.icon-btn.saved{background:#E7F0F9;border-color:var(--primary);color:var(--primary-dark);font-weight:600}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 特色区 */
+.pillars{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;
+}
+.pillar{
+  background:linear-gradient(180deg,#fff,#F7FAFD);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:border-color .25s,transform .25s;
+}
+.pillar:hover{border-color:var(--primary);transform:translateY(-4px)}
+.pillar-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#C1601F;font-weight:800;margin-bottom:.9rem;
+}
+.pillar h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--primary-dark)}
+.pillar p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:18px;padding:2rem 1.6rem;text-align:center;
+}
+.stats b{display:block;font-size:1.9rem;color:#FFD2AC;line-height:1.25}
+.stats span{font-size:.86rem;color:#D8E5F2}
+
+/* 双列图文 */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.4rem,2.4vw,1.85rem);color:var(--primary-dark);margin:0 0 .8rem}
+.split p{color:var(--muted);font-size:.96rem;margin:0 0 .8rem}
+.checks{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+.checks li{display:flex;gap:.55rem;align-items:flex-start;font-size:.92rem;color:var(--ink)}
+.checks li::before{
+  content:"✓";color:var(--accent);font-weight:800;flex:none;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.85rem;max-width:56rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s;
+}
+.faq-item[open]{border-color:var(--primary)}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--primary-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .2s;
+}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{margin:0;padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.92rem}
+
+/* 信息流 */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.2rem 1.3rem;transition:transform .22s,box-shadow .22s;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.5px}
+.news-item h3{margin:.4rem 0 .5rem;font-size:1rem;color:var(--primary-dark)}
+.news-item p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,#1F3A5A,#2F5D8A 60%,#3C76AD);
+  border-radius:20px;color:#fff;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.3vw,1.75rem)}
+.cta-band p{margin:0;color:#D5E3F2;font-size:.94rem}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+.cta-actions .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:none}
+.cta-actions .btn-primary:hover{background:#EAF2FA}
+.cta-actions .btn-ghost{border-color:rgba(255,255,255,.5)}
+
+/* 页脚 */
+footer{
+  background:#182737;color:#A9BACB;margin-top:3rem;padding:2.6rem 0 1.4rem;font-size:.88rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a:hover{color:#FFC99A}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;
+}
+
+/* 提示条 */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(24,39,55,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;z-index:80;
+  box-shadow:0 8px 20px rgba(31,58,91,.3);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary-dark)}
+
+:focus-visible{outline:3px solid rgba(232,132,60,.55);outline-offset:2px;border-radius:6px}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{flex-direction:row;flex-wrap:wrap}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem 0;border-bottom:1px solid #EEF2F7;font-size:.98rem}
+  .nav-cta{display:none}
+  .hero-facts{grid-template-columns:1fr;gap:.6rem}
+  .hero-facts div{display:flex;justify-content:space-between;align-items:center;text-align:left}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{padding:1.5rem 1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="PPT背景模板首页">
+      <span class="logo-mark">PP</span>PPT背景模板
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#gallery">背景库</a></li>
+        <li><a href="#why">选图要点</a></li>
+        <li><a href="#style">风格指南</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" id="copyLink">复制本站链接</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">PPT背景模板 · 高清素材库</span>
+        <h1>为每一页演示找到合适的<em>ppt背景模板</em></h1>
+        <p>商务提案、科技发布、学术答辩、品牌活动——不同场合需要不同的视觉语言。我们按用途整理实用、耐看、分辨率可靠的 ppt背景模板，附配色与文字排版建议，让演示文稿的第一眼就有分量。</p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary">浏览背景库</a>
+          <a href="#style" class="btn btn-ghost">查看风格指南</a>
+        </div>
+      </div>
+      <div class="hero-facts" aria-label="资源统计">
+        <div><strong>1200+</strong><span>可用背景素材</span></div>
+        <div><strong>4K</strong><span>最高输出分辨率</span></div>
+        <div><strong>9</strong><span>常用场景分类</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">背景库</span>
+        <h2>按场景挑选 ppt背景模板</h2>
+        <p>输入关键词即时筛选，或点击标签快速切换分类。每张背景均标注推荐分辨率与适用文字颜色，方便直接套用到演示文稿。</p>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="search-box">
+            <span aria-hidden="true">🔍</span>
+            <label for="searchInput" class="search-hint" style="position:absolute;left:-9999px">搜索背景模板</label>
+            <input type="search" id="searchInput" placeholder="搜索：商务 / 科技 / 极简 / 学术 / 医疗 …" autocomplete="off">
+          </div>
+          <span class="search-hint" id="searchHint">共 9 张</span>
+        </div>
+        <div class="tags" role="group" aria-label="分类筛选">
+          <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="商务" aria-pressed="false">商务</button>
+          <button class="tag" data-tag="科技" aria-pressed="false">科技</button>
+          <button class="tag" data-tag="极简" aria-pressed="false">极简</button>
+          <button class="tag" data-tag="学术" aria-pressed="false">学术</button>
+          <button class="tag" data-tag="医疗" aria-pressed="false">医疗</button>
+          <button class="tag" data-tag="教育" aria-pressed="false">教育</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="商务" data-keywords="商务 深蓝 提案 深色 稳重">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="深蓝色调现代会议室商务背景，适合企业年度总结演示" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>深蓝会议室商务背景</h3>
+            <p>稳重不沉闷，适合年度总结、客户提案，白色标题字清晰可读。</p>
+            <div class="card-meta"><span class="chip">商务</span><span class="chip">1920×1080</span><span class="chip">深色标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科技" data-keywords="科技 数据 蓝紫 发布会 电路">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="蓝紫色地球网络光点科技背景，适合技术发布会与数据汇报" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>蓝紫网络科技背景</h3>
+            <p>光点与网格构建纵深，适合产品发布、数据汇报的封面页。</p>
+            <div class="card-meta"><span class="chip">科技</span><span class="chip">3840×2160</span><span class="chip">浅色标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="214">👍 <span>214</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="极简" data-keywords="极简 留白 浅灰 排版 干净">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="浅灰留白极简背景搭配细小几何线条，适合高密度文字排版" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>留白极简浅灰背景</h3>
+            <p>大面积留白，文字信息密度高时仍保持页面呼吸感。</p>
+            <div class="card-meta"><span class="chip">极简</span><span class="chip">1920×1080</span><span class="chip">深灰标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96">👍 <span>96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="学术" data-keywords="学术 图书馆 答辩 沉稳 期刊">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="图书馆书架虚化学术背景，适合学位论文答辩与课程汇报" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>书架虚化学术背景</h3>
+            <p>低饱和虚化处理，不干扰正文，适合论文答辩与研究汇报。</p>
+            <div class="card-meta"><span class="chip">学术</span><span class="chip">1920×1080</span><span class="chip">深色标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="73">👍 <span>73</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="医疗" data-keywords="医疗 健康 浅蓝 洁净 医院">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="浅蓝色洁净医疗场景背景，适合健康科普与医院科室汇报" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>浅蓝洁净医疗背景</h3>
+            <p>干净通透的色调，适合健康科普、科室汇报与药品说明。</p>
+            <div class="card-meta"><span class="chip">医疗</span><span class="chip">2560×1440</span><span class="chip">深蓝标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="58">👍 <span>58</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="教育" data-keywords="教育 黑板 课堂 粉笔 校园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="教室黑板与粉笔教育主题背景，适合教学课件与班会演示" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>黑板粉笔教育背景</h3>
+            <p>温润黑板质感，适合教学课件、公开课与校园活动展示。</p>
+            <div class="card-meta"><span class="chip">教育</span><span class="chip">1920×1080</span><span class="chip">浅色标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="141">👍 <span>141</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="商务" data-keywords="商务 城市 天际线 现代 发布会">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=70" alt="现代城市天际线商务背景，适合品牌招商与城市项目介绍" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>城市天际线商务背景</h3>
+            <p>低角度建筑线条带来秩序感，适合招商、地产与品牌介绍。</p>
+            <div class="card-meta"><span class="chip">商务</span><span class="chip">3840×2160</span><span class="chip">白色标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="188">👍 <span>188</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科技" data-keywords="科技 电路 芯片 蓝色 硬件">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="电路板微观纹理科技背景，适合硬件介绍与技术方案演示" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>电路板微观科技背景</h3>
+            <p>细密电路纹理，适合硬件产品、技术方案与研发汇报。</p>
+            <div class="card-meta"><span class="chip">科技</span><span class="chip">1920×1080</span><span class="chip">浅色标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="167">👍 <span>167</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="极简" data-keywords="极简 渐变 几何 柔和 报告">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?auto=format&fit=crop&w=800&q=70" alt="柔和蓝紫渐变几何极简背景，适合创意提案与设计周报" loading="lazy">
+            <span class="card-badge">16:9</span>
+          </div>
+          <div class="card-body">
+            <h3>柔和渐变几何背景</h3>
+            <p>低对比渐变，视觉柔和，适合创意提案与季度设计周报。</p>
+            <div class="card-meta"><span class="chip">极简</span><span class="chip">2560×1440</span><span class="chip">深色标题</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="112">👍 <span>112</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">选图要点</span>
+        <h2>一张好背景，先解决这三个问题</h2>
+        <p>背景不是装饰品，它决定观众能否在几秒内抓到重点。选择 ppt背景模板 时，先看对比度，再看信息密度，最后才考虑美观。</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon">01</div>
+          <h3>文字对比度优先</h3>
+          <p>背景明度与标题字色必须拉开差距。深色背景配白字，浅色背景配深灰字，避免使用花哨图案压住正文字形。</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">02</div>
+          <h3>控制视觉噪音</h3>
+          <p>细节过于密集的背景会分散注意力。选择虚化、留白或大面积纯色区域，为关键数据留出安静的位置。</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">03</div>
+          <h3>统一整套视觉</h3>
+          <p>一套演示文稿使用同一色系的 ppt背景模板，页面之间切换更自然，品牌识别度也随之提高。</p>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:2rem">
+        <div><b>16:9</b><span>主流宽屏比例</span></div>
+        <div><b>≤300KB</b><span>建议单图体积</span></div>
+        <div><b>2–3色</b><span>常用配色数量</span></div>
+        <div><b>3秒</b><span>封面注意力窗口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="style">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">风格指南</span>
+        <h2>不同场合的 ppt背景模板 搭配建议</h2>
+        <p>商业汇报往往追求可信与克制，深蓝、灰蓝、炭灰一类的中性色最稳妥；产品发布则需要一点视觉冲击，渐变色与光影更能传达“新”的感觉。</p>
+        <p>教学与培训场景可以适度活泼，但底色仍应保持干净，让图示和公式成为主角。医疗、金融等专业内容建议降低饱和度，避免色彩引起误读。</p>
+        <ul class="checks">
+          <li>封面页使用强背景，内容页切换为浅色同系背景</li>
+          <li>标题字重不低于中等，正文行距保持 1.4 倍以上</li>
+          <li>图表配色不超过三种，并与背景形成明度差</li>
+          <li>导出前统一压缩图片，避免文件体积过大</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="团队围绕演示屏幕讨论背景配色与排版方案" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业动态</span>
+        <h2>与演示设计相关的近期资讯</h2>
+        <p>从宽屏比例到动态背景，演示文稿的视觉趋势一直在变。以下内容帮助你把 ppt背景模板 用在更合适的时机。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>16:9 仍是主流，21:9 场景增多</h3>
+          <p>越来越多的发布会采用超宽屏投影，挑选背景模板时建议确认素材的横向延展空间，避免两侧被裁切后主体缺失。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-10">2026-12-10</time>
+          <h3>低饱和配色在年度总结中回归</h3>
+          <p>团队汇报更倾向使用灰蓝、浅卡其等低饱和背景，视觉压力更小，长时间观看不易疲劳，也便于统一多份材料。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-02">2026-12-02</time>
+          <h3>动态背景需控制时长与频率</h3>
+          <p>循环动效适合封面与过渡页，但正文页保持静态更利于阅读。动效背景建议循环时长在 10 秒以上，避免闪烁干扰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 ppt背景模板 的常见疑问</h2>
+        <p>点击问题展开查看解答，内容持续更新，覆盖分辨率、版权与排版等高频关注点。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>背景模板建议使用多大分辨率？</summary>
+          <p>常规投影与线上会议建议 1920×1080 即可；需要打印或大屏展示时，优先选择 3840×2160 的素材，避免放大后出现模糊与颗粒感。</p>
+        </details>
+        <details class="faq-item">
+          <summary>深色背景会不会影响阅读？</summary>
+          <p>取决于文字对比度。深色背景使用白色或浅灰字，并适当增加字号与行距，阅读体验并不会变差，在暗环境投影时反而更清晰。</p>
+        </details>
+        <details class="faq-item">
+          <summary>一套演示文稿可以混用不同风格吗？</summary>
+          <p>可以，但需要保持色系统一。建议封面使用视觉强度高的模板，内容页切换为同色系浅背景，章节过渡页再回到强背景，形成节奏而非杂乱。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如何判断背景是否抢了内容风头？</summary>
+          <p>把页面缩小到缩略图尺寸观察，如果第一眼看到的是背景细节而不是标题和数据，说明视觉权重失衡，应更换或进一步虚化背景。</p>
+        </details>
+        <details class="faq-item">
+          <summary>背景图片体积过大怎么处理？</summary>
+          <p>建议导出为 JPG 或 WebP，压缩质量控制在 80 左右；单张图片体积尽量不超过 300KB，整份演示文稿控制在 20MB 以内更利于传输。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把收藏的背景存进你的素材夹</h2>
+          <p>点击卡片上的收藏按钮即可标记，页面会保留你的选择状态。需要引用时，可直接复制本站链接分享给同事协作挑选。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink2">复制分享链接</button>
+          <a href="#gallery" class="btn btn-ghost">返回背景库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>PPT背景模板</h4>
+        <p>专注演示视觉资源的整理与推荐，覆盖商务、科技、极简、学术、医疗与教育等常用场景，持续更新高清背景与配色建议。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#gallery">背景库</a></li>
+          <li><a href="#why">选图要点</a></li>
+          <li><a href="#style">风格指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门分类</h4>
+        <ul>
+          <li><a href="#gallery">商务提案背景</a></li>
+          <li><a href="#gallery">科技发布背景</a></li>
+          <li><a href="#gallery">极简留白背景</a></li>
+          <li><a href="#gallery">学术答辩背景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li>建议先确定文字颜色</li>
+          <li>保持整套色系统一</li>
+          <li>导出前压缩图片体积</li>
+          <li>大屏展示优先高分辨率</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 PPT背景模板 · 演示视觉资源站</span>
+      <span>本站内容用于展示与学习参考</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchTag = (activeTag === '全部') || (tag === activeTag);
+      var matchText = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '共 ' + visible + ' 张' + (q ? '（关键词：' + input.value.trim() + '）' : '');
+    var empty = document.getElementById('emptyState');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyState';
+        empty.className = 'empty-state';
+        empty.textContent = '没有找到匹配的 ppt背景模板，试试更换关键词或切换到“全部”分类。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){ empty.remove(); }
+  }
+  input.addEventListener('input', applyFilter);
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      t.setAttribute('aria-pressed','true');
+      activeTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n--;
+      } else {
+        btn.classList.add('liked');
+        n++;
+        toast('已点赞，感谢你的反馈');
+      }
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入你的素材夹');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyURL(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给同事'); })
+      .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyURL);
+  document.getElementById('copyLink2').addEventListener('click', copyURL);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
